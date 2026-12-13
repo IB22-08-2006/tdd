@@ -53,6 +53,5 @@ describe("isPrime", () => {
 // The callback is important: it lets Vitest catch the error
 // when the function is actually executed.
   it("throws an error for non-number inputs", () => {
-    expect(() => isPrime("Pikachu")).toThrow();
-  });
+    expect(() => isPrime("Pikachu" as any)).toThrow();  });
 });
