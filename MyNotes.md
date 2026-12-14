@@ -159,10 +159,8 @@ current local results:
 so the code i currently have is passing the type check, lint check and existing test suite.
 (I was SO proud to see all green)
 
-# 9. what still needs doing
-this is the part i haven't finished yet:
-I gotta keep on adding stuff here.
-
+# 9.actual project
+After further discussion with  classmates, and afterproperly understanding the concepts and going through the notion, I an taking the indx, users and posts and implement my own tests.
 
 # 10. the overall idea
 the main thing i'm trying to do in this project is not just write functions and then check them at the end.
